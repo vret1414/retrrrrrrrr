@@ -1,1 +1,1 @@
-private/dc.py
+Nothing should be ignored based on the provided file changes. The only added file is `krunker_remake.html`, which appears to be a source file that should be tracked in version control. There are no build artifacts, dependencies, temporary files, or other items that need to be ignored.
